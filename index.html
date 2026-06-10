@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberNet Simulator OS v1.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="crt-overlay"></div>
+
+    <div class="mainframe-container" id="mainframe">
+        <header class="system-header">
+            <div class="sys-title">CYBERNET_OS // NODE_ROUTER</div>
+            <div style="display: flex; gap: 15px; align-items: center;">
+                <div class="prestige-box">DARK_WEB_TOKENS: <span id="token-display">0</span> ⚜️</div>
+                <div class="trace-box">PROXY_TRACE: <span id="trace-display">0</span>%</div>
+                <div class="bot-box">ACTIVE_BOTS: <span id="bot-display">0</span> Units</div>
+                <div class="sys-wallet">SCAN_POWER: <span id="power-display">1</span> H/s</div>
+                <div class="sys-wallet">TOTAL_BALANCE: <span id="wallet-display">0</span> BTC</div>
+            </div>
+        </header>
+
+        <div id="status-terminal" class="terminal-banner">> Awaiting target network synchronization...</div>
+
+        <section class="prestige-wrapper hidden" id="prestige-sector">
+            <div class="prestige-banner">
+                <h3>⚠️ ELITE ENCRYPTION LINK SIGNAL DETECTED ⚠️</h3>
+                <p>You have compiled enough market balance to transcend your hardware footprints into deep dark web nodes. Sacrificing your terminal levels resets setup assets but earns you 1 Permanent Dark Web Token (+50% Power Engine Multiplier).</p>
+                <button class="prestige-btn" onclick="triggerAscension()">INITIATE_DARK_WEB_ASCENSION</button>
+            </div>
+        </section>
+
+        <section class="shop-wrapper">
+            <div class="shop-title">// BLACK_MARKET_HARDWARE_UPGRADES</div>
+            <div class="shop-grid" id="shop-container"></div>
+        </section>
+
+        <main class="network-grid" id="network-map"></main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

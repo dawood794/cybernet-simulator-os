@@ -1,0 +1,303 @@
+:root {
+    --cyber-black: #040406;
+    --cyber-gray: #0c0d12;
+    --cyber-blue: #00ccff;
+    --cyber-dark-blue: #003344;
+    --cyber-alert: #ffaa00;
+    --cyber-hacked: #ff2255;
+    --cyber-purple: #aa00ff;
+    --text-white: #e5f7ff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: var(--cyber-black);
+    color: var(--cyber-blue);
+    min-height: 100vh;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.crt-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.2) 50%);
+    background-size: 100% 3px;
+    z-index: 9999;
+    pointer-events: none;
+}
+
+.mainframe-container {
+    width: 100%;
+    max-width: 950px;
+    background: var(--cyber-gray);
+    border: 2px solid var(--cyber-blue);
+    border-radius: 3px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 204, 255, 0.15);
+    transition: all 0.3s ease;
+}
+
+.mainframe-container.lockdown-active {
+    border-color: var(--cyber-hacked);
+    box-shadow: 0 0 30px rgba(255, 34, 85, 0.4);
+}
+
+.system-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--cyber-blue);
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.sys-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.sys-wallet {
+    font-size: 1rem;
+    background: var(--cyber-dark-blue);
+    padding: 6px 14px;
+    border: 1px solid var(--cyber-blue);
+    color: #fff;
+    text-shadow: 0 0 8px var(--cyber-blue);
+}
+
+.trace-box {
+    font-size: 1rem;
+    background: #1a1100;
+    padding: 6px 14px;
+    border: 1px solid var(--cyber-alert);
+    color: var(--cyber-alert);
+    font-weight: bold;
+}
+
+.bot-box {
+    font-size: 1rem;
+    background: #140824;
+    padding: 6px 14px;
+    border: 1px solid var(--cyber-purple);
+    color: #df99ff;
+    font-weight: bold;
+}
+
+/* 🚨 NEW: Prestige Crypto Token Indicator styling layout */
+.prestige-box {
+    font-size: 1rem;
+    background: #022415;
+    padding: 6px 14px;
+    border: 1px solid #00ff77;
+    color: #a3ffcc;
+    font-weight: bold;
+}
+
+/* 🚨 NEW: Prestige Action Section Notification Panel */
+.prestige-wrapper {
+    background: #12041c;
+    border: 2px dashed var(--cyber-purple);
+    padding: 15px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+.prestige-banner h3 {
+    color: #df99ff;
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+.prestige-banner p {
+    font-size: 0.8rem;
+    color: #bfa3cc;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+.prestige-btn {
+    background: var(--cyber-purple);
+    color: white;
+    border: 1px solid #df99ff;
+    padding: 8px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+.prestige-btn:hover {
+    background: white;
+    color: var(--cyber-purple);
+}
+.hidden {
+    display: none !important;
+}
+
+.lockdown-active .trace-box {
+    background: #2b000b;
+    border-color: var(--cyber-hacked);
+    color: var(--cyber-hacked);
+}
+
+.terminal-banner {
+    background: #00111a;
+    border: 1px dashed var(--cyber-dark-blue);
+    padding: 10px;
+    font-size: 0.85rem;
+    color: var(--cyber-alert);
+    margin-bottom: 25px;
+}
+
+.shop-wrapper {
+    background: #06090e;
+    border: 1px solid var(--cyber-dark-blue);
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.shop-title {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: var(--cyber-alert);
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.upgrade-card {
+    background: #0c0f17;
+    border: 1px solid #162233;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.up-name {
+    font-size: 0.85rem;
+    color: var(--text-white);
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.up-meta {
+    font-size: 0.75rem;
+    color: #557788;
+    margin-bottom: 10px;
+}
+
+.buy-btn {
+    width: 100%;
+    background: var(--cyber-dark-blue);
+    color: var(--cyber-blue);
+    border: 1px solid var(--cyber-blue);
+    padding: 6px;
+    cursor: pointer;
+    font-size: 0.75rem;
+    font-weight: bold;
+    transition: all 0.1s ease;
+}
+
+.buy-btn:hover {
+    background: var(--cyber-blue);
+    color: var(--cyber-black);
+}
+
+.network-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.node-card {
+    background: #08090d;
+    border: 1px solid var(--cyber-dark-blue);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.2s ease;
+}
+
+.node-card:hover {
+    border-color: var(--cyber-blue);
+    box-shadow: 0 0 10px rgba(0, 204, 255, 0.1);
+}
+
+.node-card h3 {
+    color: var(--text-white);
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.node-meta {
+    font-size: 0.75rem;
+    color: #557788;
+    margin-bottom: 15px;
+}
+
+.vault-section {
+    margin-bottom: 20px;
+}
+
+.vault-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    margin-bottom: 4px;
+}
+
+.bar-container {
+    width: 100%;
+    height: 8px;
+    background: #10141a;
+    border: 1px solid var(--cyber-dark-blue);
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background: var(--cyber-blue);
+    width: 100%;
+    transition: width 0.3s ease;
+}
+
+.attack-btn {
+    width: 100%;
+    background: transparent;
+    color: var(--cyber-blue);
+    border: 1px solid var(--cyber-blue);
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.8rem;
+    transition: all 0.1s ease;
+}
+
+.attack-btn:hover {
+    background: var(--cyber-blue);
+    color: var(--cyber-black);
+}
+
+.attack-btn:disabled {
+    border-color: #331122;
+    color: #552233;
+    cursor: not-allowed;
+    background: transparent;
+}
+
+.node-card.drained { border-color: var(--cyber-hacked); }
+.node-card.drained .bar-fill { background: var(--cyber-hacked); }
+.node-card.drained h3 { color: var(--cyber-hacked); }
